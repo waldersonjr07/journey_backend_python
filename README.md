@@ -5,7 +5,7 @@ Repositório destinado aos meus estudos, anotações técnicas e projetos práti
 Estudos, exercícios e projetos práticos de desenvolvimento Back-end com Python, Git,
 SQL (PostgreSQL), Linux e APIs REST
 
-Sigo a estrutura da trilha de data engineer com alguns ajustes, localizada nesse site: [Jornada de estudo Data Engineer](https://jornadadevheroi.com/?fbclid=PAT01DUAVoTSxleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp_YS-Y6dKc08YPsR7F-F5ECOL_zB7dgKG5WiBK9tYsliHUJ7GJHN0SCsoIFk_aem_LdjkoFFwenO4ZS33qucXUg)
+Sigo a estrutura da trilha de data engineer com alguns ajustes, localizada nesse site: [Jornada de estudo: Data Engineer](https://jornadadevheroi.com/?fbclid=PAT01DUAVoTSxleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp_YS-Y6dKc08YPsR7F-F5ECOL_zB7dgKG5WiBK9tYsliHUJ7GJHN0SCsoIFk_aem_LdjkoFFwenO4ZS33qucXUg)
 
 ## Progresso da Trilha
 
