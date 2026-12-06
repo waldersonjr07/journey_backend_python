@@ -9,8 +9,8 @@ Sigo a estrutura da trilha de data engineer com alguns ajustes, localizada nesse
 
 ## Progresso da Trilha
 
-- [ ] **01. Lógica de Programação e Algoritmos** (Em andamento)
-- [ ] **02. Git e GitHub no Terminal**
+- [X] **01. Lógica de Programação e Algoritmos** (Concluído)
+- [ ] **02. Git e GitHub no Terminal** (Em andamento)
 - [ ] **03. Python (Fundamentos e POO)**
 - [ ] **04. Banco de Dados SQL (PostgreSQL)**
 - [ ] **05. Linux e Linha de Comando**
