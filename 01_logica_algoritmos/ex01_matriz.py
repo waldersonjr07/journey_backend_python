@@ -1,23 +1,19 @@
 matriz = []
-maior_val = 0
-soma_par = 0
-soma_coluna = 0
+soma_diagonal = 0
 
 for l in range(3):
     linha = []
     for c in range(3):
-        val = int(input(f'Digite o valor para [{l}, {c}]: '))
-        if val % 2 == 0:
-            soma_par += val
-        for matriz in [1]:
-            max(val)
-        for matriz in [l][2]:
-            soma_coluna += val
+        val = int(input('Insira um valor: '))
         linha.append(val)
+        if c == l:
+            soma_diagonal += val
     matriz.append(linha)
 
-print('\n--- Matriz ---')
+print('-- MATRIZ --')
 for l in range(3):
     for c in range(3):
-        print(f'{matriz[l][c]:^5}', end='')
+        print(f'[{matriz[l][c]:^5}]', end='')
     print()
+
+print(f'Soma da diagonal principal: {soma_diagonal}')
