@@ -10,11 +10,11 @@ Sigo a estrutura da trilha de data engineer com alguns ajustes, localizada nesse
 ## Progresso da Trilha
 
 - [X] **01. Lógica de Programação e Algoritmos** (Concluído)
-- [ ] **02. Git e GitHub no Terminal** (Em andamento)
-- [ ] **03. Python (Fundamentos e POO)**
-- [ ] **04. Banco de Dados SQL (PostgreSQL)**
-- [ ] **05. Linux e Linha de Comando**
-- [ ] **06. Redes e APIs REST (FastAPI)**
+- [X] **02. Git e GitHub no Terminal** (Concluído)
+- [ ] **03. Python (Fundamentos e POO)** (Em andamento)
+- [ ] **04. Banco de Dados SQL (PostgreSQL)** (Em andamento)
+- [ ] **05. Redes e APIs REST (FastAPI)** (Em andamento)
+- [ ] **06. Linux e Linha de Comando**
 - [ ] **07. Docker e Deploy**
 
 ## Estrutura do Repositório
